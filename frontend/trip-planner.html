@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner - Discover Dakshina Kannada</title>
+    <link rel="stylesheet" href="css/trip-planner.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <a href="index.html" class="logo-link">
+            <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png" alt="WanderNext Logo" class="logo">
+            <span class="site-name">WanderNext</span>
+        </a>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="hotels.html">Hotels & Stays</a>
+            <a href="events.html">Events & Festivals</a>
+            <a href="trip-planner.html">Trip Planner</a>
+        </nav>
+    </header>
+    
+    <main class="planner-container">
+        <h1>Plan Your Perfect Trip</h1>
+        <p class="intro-text">Select your favorite destinations and customize your trip itinerary for Dakshina Kannada & Karnataka.</p>
+
+        <!-- Step 1: Select Destinations -->
+        <section class="step">
+            <h2>Step 1: Select Destinations</h2>
+            <div class="destination-grid">
+                <!-- Example placeholder cards -->
+                <div class="destination-card">
+                    <input type="checkbox" id="dest1" name="destinations" value="Someshwara Beach">
+                    <label for="dest1">
+                        <img src="images/placeholder.jpg" alt="Someshwara Beach">
+                        <h3>Someshwara Beach</h3>
+                        <p>Golden sands and rocky shores with mesmerizing sunsets.</p>
+                    </label>
+                </div>
+
+                <div class="destination-card">
+                    <input type="checkbox" id="dest2" name="destinations" value="Dharmasthala Temple">
+                    <label for="dest2">
+                        <img src="images/placeholder.jpg" alt="Dharmasthala Temple">
+                        <h3>Dharmasthala Temple</h3>
+                        <p>Historic pilgrimage site surrounded by scenic beauty.</p>
+                    </label>
+                </div>
+
+                <div class="destination-card">
+                    <input type="checkbox" id="dest3" name="destinations" value="Kudremukh Trek">
+                    <label for="dest3">
+                        <img src="images/placeholder.jpg" alt="Kudremukh Trek">
+                        <h3>Kudremukh Trek</h3>
+                        <p>Mountain adventure through lush greenery and wildlife.</p>
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Step 2: Trip Details -->
+        <section class="step">
+            <h2>Step 2: Trip Details</h2>
+            <form id="tripForm">
+                <label for="start-date">Start Date:</label>
+                <input type="date" id="start-date" name="start-date" required>
+
+                <label for="end-date">End Date:</label>
+                <input type="date" id="end-date" name="end-date" required>
+
+                <label for="travelers">Number of Travelers:</label>
+                <input type="number" id="travelers" name="travelers" min="1" required>
+
+                <label for="budget">Budget (₹):</label>
+                <input type="number" id="budget" name="budget" min="1000" required>
+
+                <label for="travel-type">Travel Type:</label>
+                <select id="travel-type" name="travel-type">
+                    <option value="leisure">Leisure</option>
+                    <option value="adventure">Adventure</option>
+                    <option value="cultural">Cultural</option>
+                </select>
+
+                <label for="activities">Preferred Activities:</label>
+                <textarea id="activities" name="activities" placeholder="E.g., Trekking, Beach, Temple visit"></textarea>
+            </form>
+        </section>
+
+        <!-- Step 3: Generate Plan -->
+        <section class="step">
+            <h2>Step 3: Preview Your Plan</h2>
+            <button class="generate-btn">Generate Trip Plan</button>
+            <div class="plan-preview">
+                <p>Your selected destinations and trip plan will appear here.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Discover Dakshina Kannada. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

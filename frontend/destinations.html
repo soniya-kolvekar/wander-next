@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - WanderNext</title>
+    <link rel="stylesheet" href="css/destinations.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+    <a href="index.html" class="logo-link">
+        <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png" alt="WanderNext Logo" class="logo">
+        <span class="site-name">WanderNext</span>
+    </a>
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="hotels.html">Hotels & Stays</a>
+        <a href="events.html">Events & Festivals</a>
+        <a href="trip-planner.html">Trip Planner</a>
+    </nav>
+</header>
+
+
+    <!-- Banner -->
+    <section class="banner">
+        <div class="banner-text">
+            <h1>Explore Dakshina Kannada</h1>
+            <p>Discover beaches, temples, trekking trails, and cultural wonders.</p>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="filters">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Beach">Beach</button>
+        <button class="filter-btn" data-category="Temple">Temple</button>
+        <button class="filter-btn" data-category="Trekking">Trekking</button>
+        <button class="filter-btn" data-category="Other">Other</button>
+    </section>
+
+    <!-- Destinations Container -->
+    <section class="destinations-container" id="destinationsContainer">
+        <!-- Cards will be injected here from JS -->
+         
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 WanderNext | Dakshina Kannada Travel</p>
+    </footer>
+    
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+<script src="js/destinations.js"></script>
+    
+</body>
+</html>

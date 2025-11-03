@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmation</title>
+    <link rel="stylesheet" href="css/confirmation.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <a href="index.html" class="logo-link">
+            <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png" alt="Logo" class="logo">
+            <span class="site-name">WanderNext</span>
+        </a>
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="hotels.html">Hotels</a>
+            <a href="events.html">Events</a>
+            <a href="trip-planner.html">Trip Planner</a>
+        </nav>
+    </header>
+
+    <!-- Ticket Confirmation -->
+    <div class="ticket-container">
+        <div class="ticket">
+            <div class="ticket-header">
+                <h2>Booking Confirmation</h2>
+                <span class="status confirmed">CONFIRMED</span>
+            </div>
+            <div class="ticket-body">
+                <p><strong>Tourist Name:</strong> <span id="touristName"></span></p>
+                <p><strong>Email:</strong> <span id="email"></span></p>
+                <p><strong>Phone Number:</strong> <span id="phone"></span></p>
+                <p><strong>Date:</strong> <span id="bookingDate"></span></p>
+                <p><strong>Price:</strong> ₹<span id="price"></span></p>
+            </div>
+            <div class="ticket-footer">
+                <p>Thank you for booking with us! Please carry this ticket for verification.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 Travel Planner | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        // Will fetch data from localStorage (set in booking.html)
+        document.getElementById("touristName").textContent = localStorage.getItem("touristName") || "";
+        document.getElementById("email").textContent = localStorage.getItem("email") || "";
+        document.getElementById("phone").textContent = localStorage.getItem("phone") || "";
+        document.getElementById("bookingDate").textContent = localStorage.getItem("bookingDate") || "";
+        document.getElementById("price").textContent = localStorage.getItem("price") || "";
+    </script>
+</body>
+</html>
